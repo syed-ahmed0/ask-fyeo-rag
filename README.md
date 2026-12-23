@@ -1,5 +1,9 @@
 # AskFYEO — student-services RAG assistant
 
+**[▶ Launch the live interactive demo](https://syed-ahmed0.github.io/ask-fyeo-rag/)** · No login, local setup, or model download required.
+
+**Try it in under a minute:** Select a sample enrolment or co-op question, click Ask, then inspect its ranked FAQ evidence. Try an unrelated question to see how the system abstains. The public demo performs browser-based FAQ retrieval, not LLM generation; optional local generation is documented below.
+
 A portfolio reconstruction of a 2024 student-support chatbot experiment at Toronto Metropolitan University's First-Year Engineering Office (FYEO). It demonstrates retrieval-augmented generation (RAG) using a fictional student-services knowledge base, a transparent browser demonstration, and an optional local language model.
 
 **This is an independent demonstration, not an official TMU service.** All 16 FAQ passages are synthetic; the original office data, chat sessions, credentials, and model files are excluded. Do not use this demo for real academic decisions.
@@ -17,6 +21,8 @@ The original project explored an alternative to manually finding answers to recu
 | Evaluation | 40 development questions, Python and Node.js tests |
 
 ## Demo
+
+[Open the hosted browser demo](https://syed-ahmed0.github.io/ask-fyeo-rag/) or run it locally using the instructions below.
 
 The browser demo is contained in [web/](web/). It retrieves existing FAQ text and shows ranked supporting passages, matched score, and retrieval time. **It does not generate text with an LLM.** The local API adds an optional grounded generation pipeline.
 
