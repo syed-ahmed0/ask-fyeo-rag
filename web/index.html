@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AskFYEO: a transparent, searchable student-services FAQ demonstration with optional local LLM inference.">
+<title>AskFYEO · Student support assistant</title>
+<link rel="stylesheet" href="./styles.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="./" aria-label="AskFYEO home"><span class="brand-mark">a<span>✳</span></span><span>AskFYEO<small>Student support assistant</small></span></a>
+  <div class="sidebar-main">
+    <button id="new-chat" class="new-chat"><span aria-hidden="true">＋</span> New conversation</button>
+    <p class="side-label">Try a question</p>
+    <div id="examples" class="examples"></div>
+  </div>
+  <div class="side-foot">
+    <span class="online-dot"></span><span id="system">Loading knowledge base</span>
+    <a href="https://github.com/syed-ahmed0/ask-fyeo-rag">Source code <span aria-hidden="true">↗</span></a>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar"><div><span class="eyebrow">ASKFYEO / DEMO</span><h1>Student services</h1></div><span class="mode" id="mode">Browser retrieval</span></header>
+  <div class="conversation" id="conversation" role="log" aria-live="polite" aria-label="Conversation">
+    <section id="welcome" class="welcome">
+      <span class="welcome-symbol" aria-hidden="true">✳</span>
+      <h2>How can I help?</h2>
+      <p>Ask about enrolment, academic planning, co-op, or student support. See which FAQ passages inform each answer.</p>
+      <div class="quick" id="quick"></div>
+    </section>
+  </div>
+  <div class="composer">
+    <form id="ask-form"><label for="question" class="sr-only">Your question</label><textarea id="question" maxlength="500" rows="2" placeholder="Ask a student services question…" required></textarea><button id="send" type="submit" disabled>Ask <span aria-hidden="true">↑</span></button></form>
+    <p>Fictional FAQ data. Not official TMU advice. Please do not enter personal information.</p>
+  </div>
+</main>
+<aside class="evidence" aria-label="Retrieval evidence">
+  <header><span class="eyebrow">TRANSPARENCY</span><h2>Retrieved evidence</h2><p>Inspect the passages behind the most recent answer.</p></header>
+  <div id="evidence-meta" class="evidence-meta" aria-live="polite"><b>Ready to search</b><small>Top 3 matching FAQ passages will appear here.</small></div>
+  <div id="sources" class="sources"></div>
+  <section class="mechanism"><h3>How this demo works</h3><ol><li>Search synthetic FAQ passages</li><li>Rank the most relevant evidence</li><li id="answer-step">Return the best matching passage</li></ol><p id="explanation">This public-facing browser mode searches locally; it does not run a language model.</p></section>
+</aside>
+</div>
+</body>
+</html>

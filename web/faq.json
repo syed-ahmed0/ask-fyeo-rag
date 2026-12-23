@@ -1,0 +1,267 @@
+[
+  {
+    "id": "F01",
+    "category": "Course enrolment",
+    "title": "Course enrolment and registration",
+    "keywords": [
+      "register",
+      "enroll",
+      "enrol",
+      "add course",
+      "class selection",
+      "registration",
+      "timetable",
+      "select course",
+      "course section"
+    ],
+    "answer": "In this fictional example, use the student portal to choose a class section during your enrolment window. Check prerequisite requirements and timetable conflicts before submitting the selection. Contact the advising desk if the portal reports a restriction.",
+    "source": "Synthetic student handbook · Enrolment"
+  },
+  {
+    "id": "F02",
+    "category": "Waitlists",
+    "title": "Full classes and waitlists",
+    "keywords": [
+      "waitlist",
+      "waiting list",
+      "full class",
+      "no seats",
+      "capacity",
+      "spot",
+      "seat"
+    ],
+    "answer": "If a section is full, join the waitlist when that option is available. The portal notifies you if a seat becomes available. Being on a waitlist does not mean you are enrolled, so keep an alternative section in mind.",
+    "source": "Synthetic student handbook · Waitlists"
+  },
+  {
+    "id": "F03",
+    "category": "Academic planning",
+    "title": "Prerequisites and course sequencing",
+    "keywords": [
+      "prerequisite",
+      "prerequisites",
+      "corequisite",
+      "co-requisite",
+      "sequence",
+      "course requirement",
+      "permission",
+      "override"
+    ],
+    "answer": "Review the prerequisite and co-requisite listed in the fictional course catalogue. If you do not meet a requirement, speak with an academic advisor before selecting courses. A request for an exception is not automatic approval.",
+    "source": "Synthetic student handbook · Course sequencing"
+  },
+  {
+    "id": "F04",
+    "category": "Academic planning",
+    "title": "Program changes and specializations",
+    "keywords": [
+      "switch program",
+      "change major",
+      "transfer program",
+      "specialization",
+      "discipline",
+      "engineering stream",
+      "change degree"
+    ],
+    "answer": "To explore a program or specialization change, book an advising appointment. Bring your course history and the destination program requirements. The advisor can explain the fictional application route and the effect on your academic plan.",
+    "source": "Synthetic student handbook · Program changes"
+  },
+  {
+    "id": "F05",
+    "category": "Scheduling",
+    "title": "Timetable conflicts",
+    "keywords": [
+      "schedule",
+      "timetable",
+      "overlap",
+      "conflict",
+      "clash",
+      "lab section",
+      "lecture"
+    ],
+    "answer": "Check whether another lecture or lab section avoids the overlap. If a required course still conflicts, contact the advising desk with the two course codes and section times. Do not assume a scheduling exception is approved.",
+    "source": "Synthetic student handbook · Scheduling"
+  },
+  {
+    "id": "F06",
+    "category": "Academic support",
+    "title": "Tutoring and study support",
+    "keywords": [
+      "tutor",
+      "tutoring",
+      "study group",
+      "study help",
+      "struggling",
+      "academic support",
+      "peer mentor",
+      "studying"
+    ],
+    "answer": "The fictional engineering learning centre provides peer tutoring and group study sessions. Reserve a tutorial appointment or check the sample weekly workshop schedule. Bring your own questions and attempted solutions.",
+    "source": "Synthetic student handbook · Learning centre"
+  },
+  {
+    "id": "F07",
+    "category": "Academic advising",
+    "title": "Booking an advising appointment",
+    "keywords": [
+      "advisor",
+      "adviser",
+      "advising",
+      "appointment",
+      "book meeting",
+      "talk to someone",
+      "academic counsellor"
+    ],
+    "answer": "Book an appointment using the fictional advising portal. Select the topic of your question and choose an available time. Prepare a list of questions about course selection or your academic plan. The demo does not collect student identifiers.",
+    "source": "Synthetic student handbook · Advising"
+  },
+  {
+    "id": "F08",
+    "category": "Transfer credits",
+    "title": "Transfer credit assessment",
+    "keywords": [
+      "transfer credits",
+      "credit transfer",
+      "equivalency",
+      "previous studies",
+      "recognize credits",
+      "transcript",
+      "credit assessment"
+    ],
+    "answer": "Submit the fictional transfer credit request with the course outline and transcript through the official institutional process. An evaluator reviews the course content and reports a decision. A submission does not guarantee an equivalency.",
+    "source": "Synthetic student handbook · Transfer credit"
+  },
+  {
+    "id": "F09",
+    "category": "Deadlines and forms",
+    "title": "Dropping or withdrawing from a course",
+    "keywords": [
+      "drop",
+      "withdraw",
+      "withdrawal",
+      "remove course",
+      "deadline",
+      "late drop",
+      "refund"
+    ],
+    "answer": "Review the fictional academic calendar for the applicable withdrawal deadline and any fee consequences. Speak with an advisor about changes to your study load. Use the authorized student portal rather than relying on the chatbot to change your registration.",
+    "source": "Synthetic student handbook · Withdrawal"
+  },
+  {
+    "id": "F10",
+    "category": "Student services",
+    "title": "Student ID cards",
+    "keywords": [
+      "student card",
+      "id card",
+      "identification card",
+      "campus card",
+      "lost card",
+      "replace card",
+      "photo id"
+    ],
+    "answer": "The fictional campus card office handles new and replacement student ID cards. Follow its identity verification and photo submission steps. Never provide your ID number, photo, or identity documents in this demo.",
+    "source": "Synthetic student handbook · Campus cards"
+  },
+  {
+    "id": "F11",
+    "category": "Financial services",
+    "title": "Tuition and financial aid referrals",
+    "keywords": [
+      "tuition",
+      "fees",
+      "financial aid",
+      "scholarships",
+      "bursary",
+      "payment",
+      "funding",
+      "osap",
+      "financial assistance"
+    ],
+    "answer": "The fictional student financial services office handles tuition accounts, funding, and financial aid questions. Ask the office for an authoritative assessment of your situation. Do not submit financial account details in the chatbot.",
+    "source": "Synthetic student handbook · Financial services"
+  },
+  {
+    "id": "F12",
+    "category": "Accessibility",
+    "title": "Academic accommodations",
+    "keywords": [
+      "accommodations",
+      "accessibility",
+      "accessible",
+      "disability",
+      "extra time",
+      "access support",
+      "accommodation"
+    ],
+    "answer": "Contact the fictional accessibility office to discuss the process for requesting academic accommodations. An authorized advisor explains documentation and arrangements. Do not enter medical details into this demonstration.",
+    "source": "Synthetic student handbook · Accessibility"
+  },
+  {
+    "id": "F13",
+    "category": "Co-op and careers",
+    "title": "Co-op and internship advising",
+    "keywords": [
+      "co-op",
+      "coop",
+      "internship",
+      "placement",
+      "work term",
+      "career",
+      "resume",
+      "employment",
+      "job"
+    ],
+    "answer": "The fictional career centre provides internship search workshops and résumé reviews. For co-op eligibility, check the program-specific requirements with a co-op advisor. This demo does not determine eligibility or guarantee a placement.",
+    "source": "Synthetic student handbook · Careers"
+  },
+  {
+    "id": "F14",
+    "category": "Assessment",
+    "title": "Missed test or exam",
+    "keywords": [
+      "missed exam",
+      "missed test",
+      "midterm",
+      "assessment",
+      "exam",
+      "makeup",
+      "make-up",
+      "deferred exam"
+    ],
+    "answer": "If you miss a fictional assessment, review the course instructions and contact the instructor or designated academic office promptly. Follow the institution's approved process for requesting consideration. A chatbot cannot approve a deferral.",
+    "source": "Synthetic student handbook · Assessments"
+  },
+  {
+    "id": "F15",
+    "category": "Technology",
+    "title": "Student portal access and password reset",
+    "keywords": [
+      "portal login",
+      "password reset",
+      "forgot password",
+      "login",
+      "sign in",
+      "account locked",
+      "technical support"
+    ],
+    "answer": "Use the fictional IT help desk's official account recovery process if you cannot sign in to the student portal. Never send passwords or verification codes to the chatbot. If recovery is unsuccessful, contact the help desk directly.",
+    "source": "Synthetic student handbook · IT support"
+  },
+  {
+    "id": "F16",
+    "category": "Academic records",
+    "title": "Transcript and enrolment confirmation",
+    "keywords": [
+      "official transcript",
+      "proof of enrollment",
+      "proof of enrolment",
+      "confirmation letter",
+      "academic record",
+      "transcript request",
+      "enrollment verification"
+    ],
+    "answer": "In the fictional portal, request a transcript or proof of enrolment using the academic records service. The records office verifies the request and provides the official document. The chatbot cannot issue or modify transcripts.",
+    "source": "Synthetic student handbook · Academic records"
+  }
+]
